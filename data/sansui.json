@@ -145,7 +145,8 @@
     },
     "circuit_family": "Classic solid-state (capacitor-coupled)",
     "sonic_source": "Family-level, keyed on circuit topology (2026-09-03)",
-    "global_ranking": "Unranked"
+    "global_ranking": "Unranked",
+    "owned": true
   },
   {
     "id": "sansui-au-777d-1969",
